@@ -1,0 +1,1 @@
+This is the Amazon Clone UI created using only Html & Css 

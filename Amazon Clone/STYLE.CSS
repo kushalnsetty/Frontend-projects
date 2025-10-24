@@ -1,0 +1,520 @@
+*{
+    margin:0;
+    padding:0;
+    font-family: Arial;
+    border: border-box;
+}
+/* complete navigation bar*/
+.navbar{
+    height: 60px;
+    background-color: #0f1111;
+    color:white;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    align-items: center;
+   
+}
+/* Amazon logo*/
+.logo{
+    height:50px;
+    width: 113px;
+    background-image: url("amazon_logo.png");
+    background-size: cover;
+    color:#007185;
+    
+}
+/* box 2*/
+#location{
+    display: flex;
+    
+}
+.location{
+   padding-top: 8px;
+   height:45px;
+   color:#d6d6d6;
+   width: 90px;
+   
+}
+#India{
+    font-size: 1.05rem ;
+    font-weight: bolder;
+    margin-left: 5px;
+    color:#ffffff 
+}
+#Deliver_to{
+    margin-left: 15px ;
+    font-size: 0.88rem;
+    font-weight:100;
+    color:#cccccc;
+}
+.border:hover{
+    border:1.5px solid white;
+    border-radius: 2px;
+}
+
+.searchBar{
+    display: flex;
+    height:40px;
+    width: 620px;
+    width:63%;
+    border-radius: 4px;
+    justify-content: space-evenly;
+
+}
+
+.category{
+    background-color: #f3f3f3;
+    border-top-left-radius: 4px;
+    border-bottom-left-radius: 4px;
+    border :none;
+    width:50px;
+    text-align: center;
+    
+}
+.category:hover{
+    background-color: rgb(192, 189, 189);
+}
+.search{
+    width:100%;
+    border:none;
+    font-size:1rem;
+}
+.search-icon{
+    background-color: #febd69;
+    color:#0f1111;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.2rem;
+    width:45px;
+    border:none;
+    border-top-right-radius: 4px;
+    border-bottom-right-radius: 4px;
+}
+.search-icon:hover{
+    background-color: #f7b35b;
+}
+.languages{
+    background-color: #0f1111;
+    color: #d6d6d6;
+    font-weight: bolder;
+    font-size: 0.8rem;
+    border:none;
+    height:50px;
+    width:43px;
+    
+}
+.Sign-in{
+    height: 40px;
+    padding: 10px 0px 4px 0px;
+    
+}
+#Sign-in{
+    font-size: .7rem;
+    font-weight: bold;
+    padding-left: 5px;
+}
+.sign-in-drop{
+    background-color: #0f1111;
+    color:white;
+    border:none;
+    font-size: .9rem;
+    font-weight: bold;
+}
+#sign-in-drop{
+    padding-left: 5px;
+}
+.box-6{
+    height: 35px;
+    padding: 10px 0px 4px 5px;
+    width:76px;
+}
+
+.fa-cart-arrow-down{
+    font-size: 28px;
+}
+#cart{
+    font-weight: bold;
+    font-size: .9rem;
+    /* height:39px;
+    width:28px;
+    text-align: end;
+    text-align: bottom; */
+    padding-top: 9px;
+}
+.cart{
+    display:flex;
+    height:35px;
+    width:70px;
+    padding-top: 10px;
+}
+/* panel */
+.panel{
+    background-color: #232f3e;
+    height:40px;
+    display:flex;
+    color:white;
+    
+}
+.panel-categories{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    width:40px;
+    height:20px;
+    padding:8px 9px 8px 9px;
+    font-weight: 500;
+    font-size: .9rem;
+    
+}
+.panel-rest{
+    display:flex;
+    justify-content: space-between;
+    width:100%;
+}
+.panel-ops{
+    display:flex;
+    /* justify-content: space-around; */
+    
+    width:40%;
+    font-weight:100;
+    align-items: center;
+}
+.panel-ops p{
+    height:35px;
+    display:flex;
+    margin-left: 10px;
+    padding:0px 10px 0px 10px;
+    justify-content: center;
+    align-items: center;
+}
+.panel-end{
+    height:35px;
+    width:180px;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    font-weight:700;
+    margin-right: 10px;
+    padding:0px 10px 0px 10px;
+}
+/* hero */
+.hero{
+    background-image: url(/hero_image.jpg);
+    background-size: cover;
+    z-index:-2;
+    height: 400px;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+}
+.hero-msg{
+    color:#0f1111;
+    background-color: #f5f6f6;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    height:40px;
+    width:98%;
+    margin-top: 200px;
+}
+
+/* contents */
+.content{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    background-color: rgba(11,18,28,.9);
+    
+    
+}
+.box{
+    height:350px;
+    width:23%;
+    margin-top: 15px;
+    padding:15px 3px 5px 3px;
+    border:2px solid black;
+    background-color: whitesmoke;
+
+    
+}
+h2{
+    margin-left: 10px;
+    margin-top: 10px;
+}
+.four-box-inside-content{
+    margin-top: 10px;
+    display: flex;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+}
+#box1-bc-img1{
+    background-image: url("/box-photos/headset.jpg");
+    background-size: contain;
+    background-repeat: no-repeat;
+    height: 115px;
+    width: 45%;
+}
+#box1-bc-img2{
+    background-image: url("/box-photos/keyboards.jpg");
+    height: 115px;
+    background-size: contain;
+    background-repeat: no-repeat;
+    width: 45%;
+}
+#box1-bc-img3{
+    background-image: url("/box-photos/computer-mice.jpg");
+    height: 115px;
+    background-size: contain;
+    background-repeat: no-repeat;
+    width: 45%;
+}
+#box1-bc-img4{
+    background-image: url("/box-photos/chairs.jpg");
+    height: 115px;
+    background-size: contain;
+    background-repeat: no-repeat;
+    width: 45%;
+}
+a{
+    text-decoration: none;
+    color: #04cbef; 
+}
+a:hover{
+    color: rgb(170, 4, 4);
+    text-decoration: underline;
+}
+.See-more{
+    display:inline-block;
+    margin-left: 13px;
+    margin-top: 13px;
+    color: #007185;
+    font-weight: bold;
+    text-decoration: none;
+    font-size: .88rem;
+}
+.See-more:hover{
+    color: rgb(170, 4, 4);
+    text-decoration: none;
+}
+.cont-dis{
+    display:flex;
+    justify-content: space-between;
+    font-weight: 200;
+    font-size: .9rem;
+}
+#box2-bc-img1{
+    background-image: url("/box-photos/jeans-under-$50.jpg");
+    background-size: contain;
+    background-repeat: no-repeat;
+    height: 115px;
+    width: 45%;
+}
+#box2-bc-img2{
+    background-image: url("/box-photos/Tops-Under-$25.jpg");
+    height: 115px;
+    background-size: contain;
+    background-repeat: no-repeat;
+    width: 45%;
+}
+#box2-bc-img3{
+    background-image: url("/box-photos/Dresses\ under\ $30.jpg");
+    height: 115px;
+    background-size: contain;
+    background-repeat: no-repeat;
+    width: 45%;
+}
+#box2-bc-img4{
+    background-image: url("/box-photos/Shoes\ under\ $50.jpg");
+    height: 115px;
+    background-size: contain;
+    background-repeat: no-repeat;
+    width: 45%;
+}
+
+#box3-bc-img1{
+    background-image: url("/box-photos/Kitchen\ &\ dining.jpg");
+    background-size: contain;
+    background-repeat: no-repeat;
+    height: 115px;
+    width: 45%;
+}
+#box3-bc-img2{
+    background-image: url("/box-photos/Homeimprovement.jpg");
+    height: 115px;
+    background-size: contain;
+    background-repeat: no-repeat;
+    width: 45%;
+}
+#box3-bc-img3{
+    background-image: url("/box-photos/decor.jpg");
+    height: 115px;
+    background-size: contain;
+    background-repeat: no-repeat;
+    width: 45%;
+}
+#box3-bc-img4{
+    background-image: url("/box-photos/beddingnbath.jpg");
+    height: 115px;
+    background-size: contain;
+    background-repeat: no-repeat;
+    width: 45%;
+}
+
+#box4-bc-img1{
+    background-image: url("/box-photos/dining.jpg");
+    background-size: contain;
+    background-repeat: no-repeat;
+    height: 115px;
+    width: 45%;
+}
+#box4-bc-img2{
+    background-image: url("/box-photos/home.jpg");
+    height: 115px;
+    background-size: contain;
+    background-repeat: no-repeat;
+    width: 45%;
+}
+#box4-bc-img3{
+    background-image: url("/box-photos/kitchen.jpg");
+    height: 115px;
+    background-size: contain;
+    background-repeat: no-repeat;
+    width: 45%;
+}
+#box4-bc-img4{
+    background-image: url("/box-photos/healthnbeauty.jpg");
+    height: 115px;
+    background-size: contain;
+    background-repeat: no-repeat;
+    width: 45%;
+}
+#box5-bc-img1{
+    background-image: url("/box-photos/dresses.jpg");
+    background-size: contain;
+    background-repeat: no-repeat;
+    height: 115px;
+    width: 45%;
+}
+#box5-bc-img2{
+    background-image: url("/box-photos/knits.jpg");
+    height: 115px;
+    background-size: contain;
+    background-repeat: no-repeat;
+    width: 45%;
+}
+#box5-bc-img3{
+    background-image: url("/box-photos/jackets.jpg");
+    height: 115px;
+    background-size: contain;
+    background-repeat: no-repeat;
+    width: 45%;
+}
+#box5-bc-img4{
+    background-image: url("/box-photos/jewelry.jpg");
+    height: 115px;
+    background-size: contain;
+    background-repeat: no-repeat;
+    width: 45%;
+}
+
+#box6-bc-img1{
+    background-image: url("/box-photos/kitchen2.jpg");
+    background-size: contain;
+    background-repeat: no-repeat;
+    height: 115px;
+    width: 45%;
+}
+#box6-bc-img2{
+    background-image: url("/box-photos/homedecor.jpg");
+    height: 115px;
+    background-size: contain;
+    background-repeat: no-repeat;
+    width: 45%;
+}
+#box6-bc-img3{
+    background-image: url("/box-photos/dining2.jpg");
+    height: 115px;
+    background-size: contain;
+    background-repeat: no-repeat;
+    width: 45%;
+}
+#box6-bc-img4{
+    background-image: url("/box-photos/smarthome.jpg");
+    height: 115px;
+    background-size: contain;
+    background-repeat: no-repeat;
+    width: 45%;
+}
+
+#box7-bc-img1{
+    background-image: url("/box-photos/pcgaming.jpg");
+    background-size: contain;
+    background-repeat: no-repeat;
+    height: 115px;
+    width: 45%;
+}
+#box7-bc-img2{
+    background-image: url("/box-photos/xbox.jpg");
+    height: 115px;
+    background-size: contain;
+    background-repeat: no-repeat;
+    width: 45%;
+}
+#box7-bc-img3{
+    background-image: url("/box-photos/playstation.jpg");
+    height: 115px;
+    background-size: contain;
+    background-repeat: no-repeat;
+    width: 45%;
+}
+#box7-bc-img4{
+    background-image: url("/box-photos/nintwndo.jpg");
+    height: 115px;
+    background-size: contain;
+    background-repeat: no-repeat;
+    width: 45%;
+}
+
+.single-image-content{
+    background-size: contain;
+    height:260px;
+    width:320px;
+    margin-left: 15px;
+    margin-right: 10px;
+}
+footer{
+    margin-top: 50px;
+}
+.foot_panel1{
+    height :45px;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #37475a;
+    color: #fff;
+    border:2px solid black;
+    font-size: .8rem;
+}
+.foot_panel2{
+    
+    background-color: #232f3e;
+    display: flex;
+    justify-content: space-evenly;
+}
+ul a{
+    display: block;
+    margin-top: 20px;
+    color:#ddd;
+}
+ul p{
+    color: #fff;
+}
+ul a:hover{
+    color:#ddd;
+    text-decoration: underline;
+}
+ul{
+    margin-top: 20px;
+}
